@@ -1,3 +1,4 @@
+// writtenBy('Closegamer', 2026)
 import { spawn } from "node:child_process"
 import fs from "node:fs"
 import os from "node:os"
