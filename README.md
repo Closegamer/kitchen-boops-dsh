@@ -139,3 +139,7 @@ dsh plugin --profile desktop remove kitchen-boops-dsh
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+writtenBy('Closegamer', 2026)
