@@ -1,0 +1,10 @@
+# The kitchen-boops bundle patch: one completion sound plugin over the base profile.
+- insert:
+    - id: kitchen-boops
+      name: 'kitchen-boops-dsh'
+      config:
+        count: 3
+        frequency: 500
+        durationMs: 180
+        gapMs: 110
+        debounceMs: 3000

@@ -1,0 +1,36 @@
+{
+  "name": "kitchen-boops-dsh",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin that plays three boop sounds when the agent finishes an answer.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.mjs", "cordis.patch.yml", "assets"],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "audio",
+    "notification",
+    "boop",
+    "alert"
+  ],
+  "homepage": "https://github.com/Closegamer/kitchen-boops-dsh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Closegamer/kitchen-boops-dsh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Closegamer/kitchen-boops-dsh/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "author": "Alexander Grigoriev (Closegamer)"
+}

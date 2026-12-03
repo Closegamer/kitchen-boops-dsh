@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="title">
+  <title id="title">Kitchen Boops</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d16"/>
+      <stop offset="1" stop-color="#2d1909"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <circle cx="800" cy="150" r="290" fill="#f59e0b" opacity="0.16"/>
+  <circle cx="160" cy="880" r="260" fill="#06b6d4" opacity="0.10"/>
+  <g filter="url(#glow)">
+    <path d="M240 590 A210 210 0 0 1 660 590 Z" fill="url(#gold)"/>
+    <rect x="437" y="380" width="26" height="80" rx="13" fill="url(#gold)"/>
+    <circle cx="450" cy="365" r="28" fill="url(#gold)"/>
+    <rect x="200" y="580" width="500" height="70" rx="31" fill="url(#base)"/>
+  </g>
+  <rect x="222" y="591" width="455" height="18" rx="9" fill="#fff7ed" opacity="0.22"/>
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round">
+    <path d="M749 445 A85 85 0 0 1 749 585" stroke-width="17" opacity="0.9"/>
+    <path d="M765 424 A108 108 0 0 1 765 606" stroke-width="14" opacity="0.65"/>
+    <path d="M781 403 A130 130 0 0 1 781 627" stroke-width="11" opacity="0.42"/>
+  </g>
+</svg>
